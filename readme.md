@@ -5,12 +5,17 @@ permalink: /
 
 # Projects
 
-This section coming soon.
+- Migrating our WordPress multisite network to Pantheon
+- Omeka S
+- [Library hours](/projects/hours)
+- Thesis submission
+- Managing soccer data
 
 # Talks
 
 Most of these are posted to Slideshare
 
+- [A Search Intent Detection API (Code4Lib 2025)](https://osf.io/8jp3u/overview)
 - [WordPress under control (Boston WP Meetup)](https://www.slideshare.net/morphosis7/wordpress-under-control-boston-wp-meetup)
 - [Reality Bytes: an overview of virtual and augmented reality (MIT Libraries)](https://www.slideshare.net/morphosis7/reality-bytes-an-overview-of-virtual-and-augmented-reality)
 - [Visualizing open access (Open Repositories 2015)](https://www.slideshare.net/morphosis7/visualizing-open-access-open-repositories-2015)
@@ -23,6 +28,12 @@ Most of these are posted to Slideshare
 
 These are 5-minute quick talks given to work colleagues. Unfortunately, not every talk has slides, but I'm listing the topics here for the sake of completeness. [See the full series here, if you are an MIT employee](https://wikis.mit.edu/confluence/display/LIBRD/Lightning+Talk+Topics)
 
+- Measuring the relevance of search results
+- Strange processes: machine learning
+- How might you measure search success?
+- Reflections on our first 100,000 search terms
+- Design thinking in action
+- "Parachuting in" versus "long term exposure": reflections on improving web accessibility
 - [Mobirise static site generator](/talks/mobirise)
 - WordPress' next big thing: Project Gutenberg
 - Google Analytics and the Linker plugin
