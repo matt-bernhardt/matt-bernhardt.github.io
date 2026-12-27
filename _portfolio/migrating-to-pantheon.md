@@ -2,8 +2,6 @@
 title: "Migrating WordPress to Pantheon"
 excerpt: "How we moved from a pet WordPress installation to a deployable application"
 collection: portfolio
-tags:
-- wordpress
 ---
 
 
