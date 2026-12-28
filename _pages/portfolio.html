@@ -1,0 +1,16 @@
+---
+layout: archive
+title: "Portfolio"
+permalink: /portfolio/
+author_profile: true
+---
+
+{% include base_path %}
+
+<p>This is a selection of projects I've worked on through the course of my career. It is also a work in progress, so I
+  ask your understanding while I work out how to present this sort of information.</p>
+
+{% for post in site.portfolio %}
+  {% include archive-single.html %}
+{% endfor %}
+

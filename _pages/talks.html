@@ -1,0 +1,49 @@
+---
+layout: archive
+title: "Talks and presentations"
+permalink: /talks/
+author_profile: true
+---
+
+{% if site.talkmap_link == true %}
+
+<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
+
+{% endif %}
+
+<h2>Refereed presentations</h2>
+
+{% for post in site.talks reversed %}
+  {% include archive-single-talk.html %}
+{% endfor %}
+
+<h2>Lightning talks</h2>
+
+<p>For more than a decade, the MIT Libraries have hosted an informal talk series which allows colleagues to share
+  information with their peers. One of the inspirations for this series was the article <a href="https://ckoster22.medium.com/why-your-company-should-be-doing-lightning-talks-c84b32e8f82b">"Why you should try lightning
+  talks" by Charlie Koster.</a>
+
+<p>Some of the talks I've given as part of this series have been titled:</p>
+
+<ul>
+  <li>Measuring the relevance of search results</li>
+  <li>Strange processes, or: how I've learned to stop worrying and do machine learning</li>
+  <li>How might you measure search success?</li>
+  <li>Reflections on our first 100,000 search terms</li>
+  <li>Design thinking in action: developing the categorization workflow in TACOS</li>
+  <li>"Parachuting in" versus "Long-term exposure": reflections on improving web accessibility</li>
+  <li>AEGIS as a model for library software</li>
+  <li>Content editing workflows</li>
+  <li>The Mobirise static site generator</li>
+  <li>WordPress' next big thing: Project Gutenberg</li>
+  <li>Google Analytics and the Linker plugin</li>
+  <li>The 15-minute rule: "You must try, and then you must ask"</li>
+  <li>Project pitch: fixing library hours</li>
+  <li>Codex hackathon project: PubLibData</li>
+  <li>Extracting Google Analytics records for external analysis</li>
+  <li>The WordPress REST API</li>
+  <li>Using Apache Bench for site performance testing</li>
+  <li>Virtual Reality and the MIT Libraries</li>
+  <li>The Amber link preservation tool</li>
+  <li>Code quality assurance in WordPress themes</li>
+</ul>
