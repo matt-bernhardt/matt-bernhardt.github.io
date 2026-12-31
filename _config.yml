@@ -29,7 +29,7 @@ author:
   bio              : "Software engineer, geek, and increasingly uncertain"
   location         : "Boston"
   employer         : "MIT Libraries"
-  uri              : "https://matt-bernhardt.github.io"
+  uri              : # "https://matt-bernhardt.github.io"
   email            : # "none@example.org" 
 
   # Academic websites
@@ -39,7 +39,7 @@ author:
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : "https://orcid.org/0000-0001-8446-8679"
-  openalex         : "https://openalex.org/authors/A5022157010"
+  openalex         : # URL
   semantic         : # URL
   ssrn             : # URL
   pubmed           : # URL
@@ -71,7 +71,7 @@ author:
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
-  slideshare       : "morphosis7"
+  slideshare       : # Username
   soundcloud       : # Username
   steam            : # Username
   telegram         : # URL
