@@ -1,0 +1,32 @@
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  /* The navigation and footer scripts set these offsets inline on resize. */
+  padding: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.masthead {
+  position: relative;
+  top: auto;
+}
+
+#main {
+  width: 100%;
+  margin-bottom: 3em;
+}
+
+#main .sidebar {
+  position: static;
+  top: auto;
+  bottom: auto;
+  overflow: visible;
+  padding-top: 0 !important;
+}
+
+.page__footer {
+  position: static;
+  bottom: auto;
+  margin-top: auto;
+}

@@ -14,6 +14,10 @@
 
 See more info at https://academicpages.github.io/
 
+The local layout override in `_sass/layout/_flow.scss` keeps the masthead,
+sidebar, and footer in the normal page flow. Remove its import from
+`assets/css/main.scss` to restore the template's pinned layout.
+
 ### Additional Tutorials
 
 Additional tutorials for working with the Academic Pages template can be found at the following sites:
