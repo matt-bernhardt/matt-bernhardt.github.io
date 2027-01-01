@@ -1,8 +1,11 @@
 ---
 title: "Library Hours"
-excerpt: "How the MIT Libraries display hours of operation across multiple contexts without duplication of effort"
+excerpt: "<img src='/images/portfolio-library-hours.png' alt=''><br>How the MIT Libraries display hours of operation across multiple contexts without duplication of effort"
 collection: portfolio
+date: 2026-12-28
 ---
+
+![A screenshot of the Libraries' overall schedule, with multiple rows indicating different locations and the columns showing a range of dates.](/images/portfolio-library-hours.png)
 
 ## Background
 
@@ -22,6 +25,9 @@ Information about our schedule is shown in multiple places around our website, i
 * Specific pages may also include relevant hours for that day ([Resource Sharing example](https://libraries.mit.edu/docs/))
 * And, finally, the [Hours page](https://libraries.mit.edu/hours/) includes the overall list of all locations, with a week-long grid of hours. Users can
   navigate to any future date to see the hours which have been announced.
+
+The organization needs a way to present accurate information about our schedule in a way that can be updated quickly,
+without repeated effort.
 
 ## The short version
 
